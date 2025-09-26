@@ -9,19 +9,19 @@ An experiment was done to determine the time between the end of a high-rate imag
 
 | Texp (s) | #frames | Total Exp. Time (s) | Time to save the data  (s) |
 |----------|---------|----------|---------|
-|    1e-5    |      500     |  5e-3      | 67      |
+|    1e-5    |      500    |  5e-3      | 67      |
 |     1e-5   |     1000    |  1e-2      |  134      |
 |      1e-5  |     1500    |   1.5e-2  | 200     |
-|    0.05    |      500      |   25        | 68     |
-|    0.05    |     1000     |    50       | 133     |
-|    0.05    |     1500     |    75       | 198     |
-|    0.1      |      500      |     50      | 55     |
-|    0.1      |     1000    |    100      | 101      |
-|    0.1      |     1500    |    150      | 153     |
-|    0.2      |      500     |     100     | 0.197    |
-|    0.2      |     1000    |      200    | 1.36    |
-|    0.2      |     1500    |     30       | 2.16    |
-|    0.25    |      500     |      125    | 0.160    |
+|    0.05    |      500    |   25        | 68     |
+|    0.05    |     1000    |    50       | 133     |
+|    0.05    |     1500    |    75       | 198     |
+|    0.1     |      500    |     50      | 55     |
+|    0.1     |     1000    |    100      | 101      |
+|    0.1     |     1500    |    150      | 153     |
+|    0.2     |      500    |     100     | 0.197    |
+|    0.2     |     1000    |      200    | 1.36    |
+|    0.2     |     1500    |     30       | 2.16    |
+|    0.25    |      500    |      125    | 0.160    |
 |    0.25    |     1000    |      250    | 0.168    |
 |    0.25    |     1500    |     375     | 0.183    |
 
@@ -33,9 +33,9 @@ Next, some experiments were done based on the previously presented results, to t
 
 | Exp ID | Texp (s) | #frames | Total Exp. Time (s) | Time to save the data  (s) |
 |--------------|----------|---------|----------|---------|
-|         1          |    0.1      |     6000    |     600      | 626   |
-|         2          |    0.1      |     18000  |     1800    | ---     |
-|         3          |    0.15    |     9000    |     1350    |  475    |
+|         1          |    0.1      |     6000    |     600     | 626   |
+|         2          |    0.1      |     18000   |     1800    | ---     |
+|         3          |    0.15     |     9000    |     1350    |  475    |
 |         4          |    0.2      |     9000    |     1800    | 8.49  |
 
 For the experiment 1, the total exposure time is comparable to the time needed to save the images in the computer disk. For experiment 2, the amount of data allocated in the RAM memory was larger than 90% and, therefore, the experiment needed to be aborted. Experiment 4 shows that the acquisition of high cadence image series with an exposure time of 0.2 can be done without extrapolating the acquisitionj system limitations.
@@ -47,8 +47,8 @@ This section described the tests of image acquisition with high cadence using th
 
 | Exp ID | Texp (s) | #frames | Total Exp. Time (s) | Time to save the data  (s) |
 |--------------|----------|---------|----------|---------|
-|         1          |    0.1      |     6000    |     600     | 244 |
-|         3          |    0.15     |     9000    |     1350    | |
-|         4          |    0.2      |     9000    |     1800    | |
+|         1          |    0.04     |     6000    |     240     | 240 |
+|         2          |    0.1      |     6000    |     600     | 244 |
+|         3          |    0.15     |     9000    |     1350    | 375 |
 
 Some considerations for the presented results are the fact that AndorSolis waits for the acquisition to finish before starting to write the data into the computer disk. However, when writting the images into the disk, the data is split in several FITS files composed of cubes of ~500 images. This characteristic is considered the main reason for the difference of the times between S4ACS and AndorSolis.
