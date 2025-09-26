@@ -39,3 +39,16 @@ Next, some experiments were done based on the previously presented results, to t
 |         4          |    0.2      |     9000    |     1800    | 8.49  |
 
 For the experiment 1, the total exposure time is comparable to the time needed to save the images in the computer disk. For experiment 2, the amount of data allocated in the RAM memory was larger than 90% and, therefore, the experiment needed to be aborted. Experiment 4 shows that the acquisition of high cadence image series with an exposure time of 0.2 can be done without extrapolating the acquisitionj system limitations.
+
+
+## High cadence tests using AndorSolis
+
+This section described the tests of image acquisition with high cadence using the software provided by the manufacturer of the SPARC4 cameras, named AndorSolis. Our intent with this test is to obtained a comparison of the performance provided by this software and S4ACS. This test was done using the acquisition computer 2 and the channel r of SPARC4. The camera was configured with a full-frame resolution, no bining, EM mode, and a readout rate of 30 MHz. The image acquisition was done using the kinetic mode and frame transfer options, for different number of frames and exposure times. In addition, the time to save the acquired data was calculated based on the "Criated in" and "Last modification" timestamps found in the metadata of the generated FITS files. Table bellow presents the results obtained is this experiment.
+
+| Exp ID | Texp (s) | #frames | Total Exp. Time (s) | Time to save the data  (s) |
+|--------------|----------|---------|----------|---------|
+|         1          |    0.1      |     6000    |     600     | |
+|         3          |    0.15     |     9000    |     1350    | |
+|         4          |    0.2      |     9000    |     1800    | |
+
+Some considerations for the presented results are the fact that AndorSolis waits for the acquisition to finish before starting to write the data into the computer disk.
