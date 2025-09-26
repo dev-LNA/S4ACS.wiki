@@ -26,22 +26,23 @@ This section describes the experiments made to test the performance of the acqui
 Based on these data, it can be observed that the time required for S4ACS to save all images to disk was approximately the same for the cases where texp=1e-5 s and 0.05 s. For the experiment with texp=0.2 s, this time reduced to a few seconds, while for the case where texp=0.25 s, this value was approximately constant for all values ​​of the number of frames used. This result is related to the use of the camera frame-transfer mode and indicates that the average time required to write an image is 170 ms, added to some internal application delays.
 
 
-Next, some experiments were done based on the previously presented results, to test the system performance even further. These experiments were designed to investigate the capability of the system in acquiring series of images that are large enough to allow the observation of a scientific object during a time interval of 30 minutes. The table below shows some experiments performed to meet this demand. Those results were the total exposure time is smaller than 30 minutes presents a configuration for which the quantity of data alocated in the RAM memory for a 30 minutes observation exceeds 90%. For this reason, the length of the series was limited to prevent the system to run out of memory. The columns display an experiment identifier, the exposure time and number of frames used, the total exposure time of the image series, and the time required to save all images. 
+To test the system performance even further, some experiments were done based on the previously presented results. These experiments were designed to provide a perspective of the system capability in acquiring images with a total exposure time of 30 minutes. The table below shows some experiments performed to meet this demand. The columns display an experiment identifier, the exposure time and number of frames used, the total exposure time of the image series, and the time required to save all images. For some of the experiments, the quantity of RAM memory required to store the images to be saved was larger than the memory made available by the computer. For those cases, the number of frames was reduced such that the maximum memory allocated by the application was 90%.
 
 
 | Exp ID | Texp (s) | #frames | Total Exp. Time (s) | Time to save the data  (s) |
 |--------------|----------|---------|----------|---------|
 |         1          |    0.1      |     6000    |     600     | 626   |
-|         2          |    0.1      |     18000   |     1800    | ---     |
-|         3          |    0.15     |     9000    |     1350    |  475    |
+|         2          |    0.1      |     18000   |     1800    | ---   |
+|         3          |    0.15     |     9000    |     1350    |  475  |
 |         4          |    0.2      |     9000    |     1800    | 8.49  |
 
-For the experiment 1, the total exposure time is comparable to the time needed to save the images in the computer disk. For experiment 2, the amount of data allocated in the RAM memory was larger than 90% and, therefore, the experiment needed to be aborted. Experiment 4 shows that the acquisition of high cadence image series with an exposure time of 0.2 can be done without extrapolating the acquisitionj system limitations.
+
+For the experiment 1, the total exposure time is comparable to the time needed to save the images in the computer disk. For experiment 2, the amount of data allocated in the RAM memory was larger than 90% and, therefore, the experiment needed to be aborted. Experiment 3 shows that the system is capable of providing a total exposure time of 20 minutes, for a texp~0.15 s. Experiment 4 shows that the acquisition of high cadence image series with an exposure time of 0.2 can be done without extrapolating the acquisition system limitations.
 
 
 ## Now using AndorSolis
 
-This section described the tests of image acquisition with high cadence using the software provided by the manufacturer of the SPARC4 cameras, named AndorSolis. Our intent with this test is to obtained a comparison of the performance provided by this software and S4ACS. This test was done using the acquisition computer 2 and the channel r of SPARC4. The camera was configured with a full-frame resolution, no bining, EM mode, and a readout rate of 30 MHz. The image acquisition was done using the kinetic mode and frame transfer options, for different number of frames and exposure times. In addition, the time to save the acquired data was calculated based on the "Criated in" and "Last modification" timestamps found in the metadata of the generated FITS files. Table bellow presents the results obtained is this experiment.
+In this section, some of the experiment previously presented were repeated using the software provided by the manufacturer of the SPARC4 cameras, named AndorSolis. Our intent was to provide a comparison of the performance provided by this software and S4ACS. This test was done using the acquisition computer 2 and the channel r of SPARC4. The camera was configured with a full-frame resolution, no bining, EM mode, and a readout rate of 30 MHz. The image acquisition was done using the kinetic mode and frame transfer options, for different number of frames and exposure times. In addition, the time to save the acquired data was calculated based on the "Criated in" and "Last modification" timestamps found in the metadata of the generated FITS files. Table bellow presents the results obtained is this experiment.
 
 | Exp ID | Texp (s) | #frames | Total Exp. Time (s) | Time to save the data  (s) |
 |--------------|----------|---------|----------|---------|
