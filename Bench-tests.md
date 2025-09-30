@@ -1,4 +1,4 @@
-This is a page dedicated to describe the tests carried out to determine the S4ACS capabiblities when using the SPARC4 CCD cameras.
+This is a page describes some bench tests performed to assist us in determining the S4ACS capabiblities when using the SPARC4 CCD cameras.
 
 
 # High cadence image aquisition
