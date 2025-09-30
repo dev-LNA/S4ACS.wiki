@@ -38,7 +38,7 @@ This page presents a list of tests desgined to validate each S4ACS functionality
 - [ ] If the exposure effect time was smaller than `0.95 x texp`, a warning message should be logged and an error flag should be written in the image header.
 - [ ] When receiving an abort acquisition request, the current acquisition should be aborted and S4ACS should be set to the IDLE state.
 - [ ] If S4ACS is run in the video mode, no image should be created after an exposure.
-- [ ] A message should be logged after then end of an image series acquisition.
+- [ ] A message should be logged after then end of an image series acquisition and the end of written the images to disk.
 - [ ] If the acquisition is paused, S4ACS should wait for the resume command request.
 - [ ] If the acquisition is stopped, S4ACS should finish the acquisition of the current sequence/cycle and change to the IDLE state.
 - [ ] When receiveing a request for configuring one fo the acquisition parameters, the provided value should be validated as a function of the allowed interval or predefined values, when applicable. Besides, an error should be logged in the case of any inconsistency. 
