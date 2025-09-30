@@ -28,8 +28,19 @@ This page presents a list of tests desgined to validate each S4ACS functionality
 
 ## Run VI
 - [ ] When receiving a request for a new operation mode, the provided parameters should be validated as a function of the allowed intervals and predefined values, when applicable. Moreover, there are some parameters that present an interdependence, which are sutther and sub-image parameters. Every paramters should be tested for valid and invalid values. In case of invalid values, a warning should be logged in the events log file.
-- [ ] The camera operation mode should be set only if no error was foundaasdd
-
+- [ ] The camera operation mode should be set only if no error is detected in the operation mode
+- [ ] The image readout time should be validated as a function of the operation mode
+- [ ] When verifying the waveplate condition, S4ACS should log a warning if, after 1.5 s of the exposure request, the waveplate stills not ready.
+- [ ] S4ACS should freeze the information to be written in the image header right before the start of the exposure
+- [ ] If the exposure effect time was smaller than `0.95 x texp`, a warning message should be logged and an error flag should be written in the image header.
+- [ ] When receiving an abort acquisition request, the current acquisition should be aborted and S4ACS should be set to the IDLE state.
+- [ ] If S4ACS is run in the video mode, no image should be created after an exposure.
+- [ ] A message should be logged after then end of an image series acquisition.
+- [ ] If the acquisition is paused, S4ACS should wait for the resume command request.
+- [ ] If the acquisition is stopped, S4ACS should finish the acquisition of the current sequence/cycle and change to the IDLE state.
+- [ ] When receiveing a request for configuring one fo the acquisition parameters, the provided value should be validated as a function of the allowed interval or predefined values, when applicable. Besides, an error should be logged in the case of any inconsistency. 
+- [ ] The request for configuring a new acquisition parameter should be accepted only if the provided value is valid.
+- [ ] The number of sequences and waveplate positions should be validated as a function of the provided `WAVEPLATE_POS` parameter.
 
 # When S4ACS is stopped
 - [ ] The external VIs should be stopped
