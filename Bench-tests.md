@@ -5,8 +5,8 @@ This is a page describes some bench tests performed to assist us in determining 
 
 This section describes the experiments made to test the performance of the acquisition system during the acquisition of images with high cadence. For that, the acquisition computer 2 together with the SPARC4 camera related to the r instrument channel were used. The camera was configured with a full-frame resolution, no binning, and a readout rate of 30 MHz, for different combinations of exposure times and number of frames. For exposure times greater than 40 ms, the frame-transfer option was used. For each combination, the time interval between the end of acquisition and the end of image writing to disk was calculated using the respective timestamps of these processes recorded in the log file. The results are presented in the table below.
 
-| Texp (s) | #frames | Total Exp. Time (s) | Time to save the data  (s) |
-|----------|---------|----------|---------|
+| Exp ID | Texp (s) | #frames | Total Exp. Time (s) | Time to save the data  (s) |
+|--------|----------|---------|---------------------|----------------------------|
 |    1e-5    |      500    |  5e-3     | 67    |
 |    1e-5    |     1000    |  1e-2     |  134  |
 |    1e-5    |     1500    |  1.5e-2   | 200   |
@@ -30,7 +30,7 @@ To test the system performance even further, some experiments were done based on
 
 
 | Exp ID | Texp (s) | #frames | Total Exp. Time (s) | Time to save the data  (s) |
-|--------------|----------|---------|----------|---------|
+|--------|----------|---------|---------------------|----------------------------|
 |         1          |    0.1      |     6000    |     600     | 626   |
 |         2          |    0.1      |     18000   |     1800    | ---   |
 |         3          |    0.15     |     9000    |     1350    |  475  |
@@ -51,4 +51,15 @@ In this section, some of the experiments previously presented were repeated usin
 |         3          |    0.15     |     9000    |     1350    | 375 |
 
 As one can see, AndorSolis needs less time to save the acquired images to the computer disk, when compated to the equivalent experiments done for S4ACS. Such a behaviour can be explained by the fact that AndorSolis groups the images in cubes of about ~500 imagens in a unique FITS file, whilst S4ACS saves each image in a separated file. On the other hand, based on experiments 1 and 2, this time is indenpendet of the chosen exposure time, which makes S4ACS faster than AndorSolis for acquisition of images series with exposure times larger than 0.2 s. This result is explained by the fact that, in S4ACS, the process of saving images occurs in parallel with the acquisition, whilst Andorsolis waits for the acquisition to finish.
+
+# 20251023
+
+In this section, we present some bench tests performed using the SPARC4 channel 2 to determine the largest number of exposures in an image series that can be acquired by the acquisition system, without extrapolating a percentage of 80 % of the RAM memory capacity allocated for the images pending to be saved. For that, the camera was configured with a full-frame spatial resolution and a readout-rate of 30 MHz, for different combinations of exposure times and total number of exposures. As the maximum number of exposures allowed in a single kinetic series for the used operation mode is 1500, the acquistion of larger image series were done adjusting the number of cycles. Table below presents the used operation modes that meet the allocated memory criteria, together with the total exposure time and the time needed by the system to write the data to the computer disk. 
+
+| Exp ID | Texp (s) | #frames | Total Exp. Time (s) | Time to save the data  (s) |
+|--------|----------|---------|---------------------|----------------------------|
+|    1   |    1e-5  |  4500   |        0.045        |           611.18           |
+|    2   |    0.05  |  5000   |        250          |           677.67           |
+|    3   |    0.1   |  6000   |        600          |           600.04           |
+|    4   |    0.15  |  9000   |        1350         |           452.91           |
 
