@@ -63,3 +63,5 @@ In this section, we present some bench tests performed using the SPARC4 channel 
 |    3   |    0.1   |  6000   |        600          |           600.04           |
 |    4   |    0.15  |  9000   |        1350         |           452.91           |
 
+These same tests were repeated using an exposure time of 1e-5 s and the spatial resolutions of 1024 x 1024 with binning of 2 pixels and 512 x 512 pixels with binning of 1 pixel. For both cases, the quantity of images allocated in the RAM memory did not exceeded de value of 50% of the RAM capacity, independently of the image series size.
+
