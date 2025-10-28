@@ -92,6 +92,6 @@ In this section, we present the tests carried out to determine the maximum numbe
 |  256x256  |   1x1   |  450.000 |
 |  256x256  |   2x2   |  1.800.000 |
 
-For some reason, the experiments with a resolution 512x512 and binning=2 or below needed a large time interval to finish the execution of the code.
+For some reason, the experiments with a resolution 512x512 and binning=2 or below needed a large time interval to finish the execution of the code. Besides, the RAM computer memory achieves 99% even toughout I garantee that the exposure time is larger than the time to write the data to the disk.
 
 
