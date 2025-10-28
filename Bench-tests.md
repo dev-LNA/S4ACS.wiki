@@ -65,12 +65,33 @@ In this section, we present some bench tests performed using the SPARC4 channel 
 
 These same tests were repeated using an exposure time of 1e-5 s and the spatial resolutions of 1024 x 1024 with binning of 2 pixels and 512 x 512 pixels with binning of 1 pixel. For both cases, the quantity of images allocated in the RAM memory did not exceeded de value of 50% of the RAM capacity, independently of the image series size.
 
-# Maximum #frames an a kinetic series
+# Maximum #frames in a kinetic series
+
+In this section, we present the tests carried out to determine the maximum number of frames that S4ACS is capable to acquired in a single kinetic series, as a function of the images spatial resolution. For that, the camera was configured with different values of sub-image and binning. Then, the number of frames was incrementally increased until an error message was raised by SDK. The number of frames used for the iteration imediatelly before was considered the maximum number of frames for that mode. 
+
+## 20250903
 
 | Sub-Image | Binning | #frames | 
 |-----------|---------|---------|
-| 1024x1024 |   1x1   |  28000  |
-|           |         |         |
-|           |         |         |
-|           |         |         |
+| 1024x1024 |   1x1   |  1500   |
+| 1024x1024 |   2x2   |  5500   |
+|  512x512  |   1x1   |  5500   |
+|  512x512  |   2x2   |  22500  |
+|  256x256  |   1x1   |  22500  |
+|  256x256  |   2x2   |  91500  |
+
+
+## Using the SDK version 2021
+
+| Sub-Image | Binning | #frames | 
+|-----------|---------|---------|
+| 1024x1024 |   1x1   |  29.000  |
+| 1024x1024 |   2x2   |  110.000 |
+|  512x512  |   1x1   |  110.000 |
+|  512x512  |   2x2   |  450.000 |
+|  256x256  |   1x1   |  450.000 |
+|  256x256  |   2x2   |  1.800.000 |
+
+For some reason, the experiments with a resolution 512x512 and binning=2 or below needed a large time interval to finish the execution of the code.
+
 
