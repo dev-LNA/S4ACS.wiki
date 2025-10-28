@@ -52,7 +52,7 @@ In this section, some of the experiments previously presented were repeated usin
 
 As one can see, AndorSolis needs less time to save the acquired images to the computer disk, when compated to the equivalent experiments done for S4ACS. Such a behaviour can be explained by the fact that AndorSolis groups the images in cubes of about ~500 imagens in a unique FITS file, whilst S4ACS saves each image in a separated file. On the other hand, based on experiments 1 and 2, this time is indenpendet of the chosen exposure time, which makes S4ACS faster than AndorSolis for acquisition of images series with exposure times larger than 0.2 s. This result is explained by the fact that, in S4ACS, the process of saving images occurs in parallel with the acquisition, whilst Andorsolis waits for the acquisition to finish.
 
-# 20251023
+## 20251023
 
 In this section, we present some bench tests performed using the SPARC4 channel 2 to determine the largest number of exposures in an image series that can be acquired by the acquisition system, without extrapolating a percentage of 80 % of the RAM memory capacity allocated for the images pending to be saved. For that, the camera was configured with a full-frame spatial resolution and a readout-rate of 30 MHz, for different combinations of exposure times and total number of exposures. As the maximum number of exposures allowed in a single kinetic series for the used operation mode is 1500, the acquistion of larger image series were done adjusting the number of cycles. Table below presents the used operation modes that meet the allocated memory criteria, together with the total exposure time and the time needed by the system to write the data to the computer disk. 
 
@@ -64,4 +64,13 @@ In this section, we present some bench tests performed using the SPARC4 channel 
 |    4   |    0.15  |  9000   |        1350         |           452.91           |
 
 These same tests were repeated using an exposure time of 1e-5 s and the spatial resolutions of 1024 x 1024 with binning of 2 pixels and 512 x 512 pixels with binning of 1 pixel. For both cases, the quantity of images allocated in the RAM memory did not exceeded de value of 50% of the RAM capacity, independently of the image series size.
+
+# Maximum #frames an a kinetic series
+
+| Sub-Image | Binning | #frames | 
+|-----------|---------|---------|
+| 1024x1024 |   1x1   |  28000  |
+|           |         |         |
+|           |         |         |
+|           |         |         |
 
