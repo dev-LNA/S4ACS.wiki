@@ -15,6 +15,7 @@ This page presents a list of tests desgined to validate each S4ACS functionality
 - [ ] S4ACS should publish a status message every 1000 ms when in the idle state, and every 200 ms for any other case.
 - [ ] A message should be logged in the events log file everytime S4ACS restablish/loose communication with an external application. In addition, the status of this communication should also be written in the published S4ACS status message.
 - [ ] When running, S4ACS should log several messages as a function of the log level STATUS, DEBBUG, INFO, WARNING, ERROR, and CRITICAL.
+- [ ] S4ACS should create three new log files every day at 12h UTC.
 
 
 ## Treat command VI
